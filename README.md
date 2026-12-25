@@ -1,141 +1,85 @@
-# <p align="center"> Bray Lozano Aguilar | Analista y Técnico de Ciberseguridad Jr
+![Bray Lozano, especialista en ciberseguridad](imagenes/banner.svg)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/eJPTv2-Certified-blue?style=for-the-badge&logo=checkpoint&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASIR-Graduated-brightgreen?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Master-Cybersecurity-8E44AD?style=for-the-badge&logo=fortinet&logoColor=white" />
-  <img src="https://img.shields.io/badge/UNIR-Cantabria_Tech_Talent-004b87?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/INCIBE-Cibercooperante-FF6600?style=for-the-badge&logo=security&logoColor=white" />
-</p>
+Soy especialista en ciberseguridad en Fonestar Sistemas, con días bastante distintos entre sí. Hay semanas de escanear vulnerabilidades, revisar repositorios y montar controles de SecOps, otras de simular ataques o campañas de phishing, y casi siempre algo de normativa, incidentes o formación a la plantilla.
 
----
+Empecé de joven, allá por 2011, arreglando ordenadores. De los años de soporte me quedan la costumbre de buscar la causa antes de tocar nada y la de explicar las cosas para que las entienda cualquiera.
 
-### >_ Sobre Mí
+La IA me pilló estudiando, así que aprendí a trabajar en seguridad con ella al lado. Recuerdo pasarme horas con una consulta de KQL para encontrar una sola cosa entre miles de registros. Con agentes que cruzan varias fuentes a la vez es cuestión de minutos, un tiempo que ahora dedico a entender lo que ha salido.
 
-Hola, soy Bray. Mi trayectoria comenzó en el soporte informático y el mantenimiento de sistemas, una base de datos operativa que me ha dado una ventaja real al dar el salto a la ciberseguridad, permitiéndome consolidar un perfil junior avanzado con una comprensión profunda de la infraestructura. Actualmente, a través del programa Cantabria Tech Talent, ejerzo como Técnico de Ciberseguridad en Fonestar, donde gestiono políticas de protección (antimalware/DLP), apoyo en auditorías de cumplimiento y participo en la respuesta a incidentes en entornos reales junto a los equipos de IT.
+Con las herramientas me ha pasado igual: Talos y Nexo están hechos con agentes, con mis pruebas y controles de seguridad de por medio, cuando antes me habría quedado en un par de scripts. Hoy aporto en áreas que hace unos años habría tenido que dejar en manos de otro.
 
-Además de la parte técnica, dedico tiempo al voluntariado como Cibercooperante en el INCIBE. Aunque mi agenda actual es apretada, busco activamente huecos para organizar mis primeras charlas de concienciación en Cantabria, contactando con escuelas y colectivos para ayudar a familias y jóvenes a prevenir riesgos digitales. Creo firmemente que la educación es la mejor barrera de seguridad, por lo que estoy a total disposición de cualquier institución que necesite este tipo de apoyo divulgativo; tienes mi contacto al final para cualquier colaboración.
+Uno de mis pasatiempos es desmontar vulnerabilidades famosas. Metabase publicó la suya casi sin detalles, así que reconstruí el ataque con técnicas de diff sobre el parche y muchas inyecciones de prueba, hasta tener una prueba de concepto funcional en varias versiones. Los agentes me quitan las horas más pesadas de ese trabajo, las que antes me dejaban fuera de este tipo de fallos.
 
----
+[braylozano.com](https://braylozano.com) - [LinkedIn](https://www.linkedin.com/in/braylozano) - [contacto@braylozano.com](mailto:contacto@braylozano.com)
 
-### >_ Productos Propios de Seguridad
+## Seguridad
 
-Dos piezas que diseño y desarrollo de cero: una plataforma integral de ciberseguridad y una herramienta open source extraída de ella.
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/Shotafry/Talos"><img src="imagenes/talos.svg" alt="Talos"></a><br><b><a href="https://github.com/Shotafry/Talos">Talos</a></b><br>Audita la seguridad de un equipo Linux o Windows con 156 comprobaciones y explica cómo corregir cada fallo.</td>
+    <td width="50%" valign="top"><a href="https://github.com/Shotafry/CopyFail-Exploits-CVE-2026-31431"><img src="imagenes/copy-fail.svg" alt="Copy Fail"></a><br><b><a href="https://github.com/Shotafry/CopyFail-Exploits-CVE-2026-31431">Copy Fail</a></b><br>Investigación sobre un fallo del kernel de Linux que da permisos de administrador a cualquier usuario.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/Shotafry/laboratorio-tfm"><img src="imagenes/laboratorio-tfm.svg" alt="Laboratorio TFM"></a><br><b><a href="https://github.com/Shotafry/laboratorio-tfm">Laboratorio TFM</a></b><br>Cinco máquinas en cuatro redes aisladas para practicar ataque y defensa, con Active Directory y Wazuh.</td>
+    <td width="50%" valign="top"><img src="imagenes/metabase.svg" alt="Metabase"><br><b>Metabase</b> - Privado<br>Prueba de concepto funcional de una inyección SQL, reconstruida con técnicas de diff y pruebas de inyección. Contrastada en varias versiones.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/Shotafry/keycloak-postgres-realm-import"><img src="imagenes/keycloak.svg" alt="Keycloak"></a><br><b><a href="https://github.com/Shotafry/keycloak-postgres-realm-import">Keycloak</a></b><br>Servidor de identidad con Docker Compose que importa su configuración en el primer arranque.</td>
+    <td width="50%" valign="top"><a href="#secops-workflows"><img src="imagenes/secops-workflows.svg" alt="SecOps Workflows"></a><br><b><a href="#secops-workflows">SecOps Workflows</a></b> - Privado<br>Cinco controles de seguridad que revisan cada cambio antes de llegar a producción.</td>
+  </tr>
+</table>
 
-| Proyecto | Descripción y Enlace |
-| :--- | :--- |
-| **<img src="https://github.com/Shotafry/Assets/blob/main/argos-logo.png" width="75"/>** | **Argos** <br> Plataforma de ciberseguridad **self-hosted** para PYME: unifica CMDB, gestión de vulnerabilidades, inteligencia de amenazas, cumplimiento (ENS), backups, flota y formación en un solo proceso. Next.js 16 · React 19 · TypeScript · SQLite/Prisma 7. Arquitectura **modular y comercial**. <br> 🔒 Privado (producto comercial) |
-| **<img src="https://github.com/Shotafry/Assets/blob/main/talos-logo.png" width="75"/>** | **Talos** <br> Auditoría de **bastionado (hardening)** de sistemas en un **único binario sin dependencias** (Linux/Windows). Solo lectura, 141 comprobaciones como datos, nota 0-100 e **informe HTML interactivo** (tema claro/oscuro, filtros, imprimible a PDF). Extraído de Argos como herramienta independiente. <br> 🔗 [Ver en GitHub](https://github.com/Shotafry/Talos) · [Releases](https://github.com/Shotafry/Talos/releases/latest) |
+### SecOps Workflows
 
----
+Plantillas para GitHub Actions que analizan cada pull request y bloquean solo los fallos nuevos.
 
-### >_ Portafolio en Vivo y Webs en Producción
+| Control | Herramienta | Qué detecta |
+| --- | --- | --- |
+| Secretos | betterleaks | Claves y contraseñas en cualquier commit del cambio |
+| Dependencias | osv-scanner | Librerías con vulnerabilidades conocidas que el código utiliza |
+| Código | opengrep, con reglas propias | Inyección SQL, ejecución de órdenes, TLS sin verificar y credenciales escritas en el código |
+| Imágenes | Trivy | Vulnerabilidades en las imágenes de contenedor |
+| Flujos | zizmor | Acciones sin fijar, permisos excesivos e inyección en GitHub Actions |
 
-Más allá del código en los repositorios, aquí puedes ver los proyectos y arquitecturas que he llevado hasta la fase de producción, abarcando desde servicios web para clientes hasta plataformas de ciberseguridad comunitarias.
+## Ecosistema propio
 
-| Proyecto | Descripción y Enlace |
-| :--- | :--- |
-| **<img src="https://github.com/Shotafry/Assets/blob/main/Logo%20Impulso%20-%20Linkedin.jpeg" width="75"/>** | **1mpulso Web Agency** <br> Mi agencia de desarrollo "Web as a Service". Construida sobre islas de Astro y Tailwind para una excelente velocidad de carga. <br> 🔗 [Visitar 1mpulso.com](https://1mpulso.com) |
-| **<img src="https://github.com/Shotafry/Assets/blob/main/Logo%20Vertical.png" width="75"/>** | **CybESphere (Fase Beta)** <br> Plataforma para centralizar eventos de ciberseguridad en España. Backend en Go, frontend en React, desplegada con metodologías DevSecOps. <br> 🔗 [Visitar cybesphere.1mpulso.com](https://cybesphere.1mpulso.com) |
-| **<img src="https://github.com/Shotafry/Assets/blob/main/logo.jpeg" width="75"/>** | **Multiservicios Izhar** <br> Proyecto entregado y en producción. Desarrollo web integral enfocado en conversión, velocidad de carga estática y SEO técnico. <br> 🔗 [Visitar multiserviciosizhar.com](https://multiserviciosizhar.com) |
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="imagenes/nexo.svg" alt="Nexo"><br><b>Nexo</b> - Privado<br>Centro de control de mi homelab en Rust y React. Vigila los servicios, recupera ficheros de las copias, apaga el servidor en orden si se va la luz y avisa por Telegram.</td>
+    <td width="50%" valign="top"><img src="imagenes/eter.svg" alt="Éter"><br><b>Éter</b> - Privado<br>Sistema de diseño del que salen mi escritorio Linux, el menú de mis televisiones y mis webs, con las mismas piezas en todos.</td>
+  </tr>
+</table>
 
----
+## Webs
 
-### >_ Mi Stack Tecnológico
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://1mpulso.com"><img src="imagenes/1mpulso.webp" alt="1mpulso"></a><br><b><a href="https://1mpulso.com">1mpulso</a></b><br>Mi estudio de webs, aplicaciones a medida y seguridad para negocios pequeños.</td>
+    <td width="50%" valign="top"><a href="https://multiserviciosizhar.com"><img src="imagenes/izhar.webp" alt="Multiservicios Izhar"></a><br><b><a href="https://multiserviciosizhar.com">Multiservicios Izhar</a></b><br>Web de una empresa de reformas de Madrid, hecha con 1mpulso.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/CybESphere"><img src="imagenes/cybesphere.webp" alt="CybESphere"></a><br><b><a href="https://github.com/CybESphere">CybESphere</a></b><br>Plataforma para reunir los eventos de ciberseguridad de España, desarrollada en equipo. Está en pausa.</td>
+    <td width="50%" valign="top"><a href="https://github.com/Shotafry/fundamentos-web"><img src="imagenes/fundamentos-web.svg" alt="Fundamentos web"></a><br><b><a href="https://github.com/Shotafry/fundamentos-web">Fundamentos web</a></b><br>Las webs con las que aprendí HTML, CSS y JavaScript en 2024, con sus correcciones actuales.</td>
+  </tr>
+</table>
 
-A continuación detallo mi ecosistema de trabajo. La primera capa incluye las tecnologías de desarrollo y sistemas operativos que utilizo como base, y la segunda engloba mis herramientas específicas de seguridad, despliegue e Inteligencia Artificial.
+## Formación
 
-**[ Core de Sistemas, Bases de Datos y Desarrollo ]**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,kali,windows,aws,cloudflare,docker,jenkins,git,github,vscode,vim,bash,powershell,python,go,php,html,css,react,astro,tailwind,mysql,postgres,elasticsearch,nginx,npm,vercel,wordpress,figma,md,raspberrypi&perline=17" />
-  </a>
-</p>
-<br>
+| Formación | Centro | Contenido |
+| --- | --- | --- |
+| Especialización en Ciberseguridad | UNIR, programa Cantabria Tech Talent | Programa del Gobierno de Cantabria con prácticas en empresa. Entré entre los 68 seleccionados de 765 candidatos |
+| Máster de Ciberseguridad | Avalado por la UCAM | Seguridad ofensiva, defensa, análisis forense y cumplimiento. Terminó con el [Laboratorio TFM](https://github.com/Shotafry/laboratorio-tfm) |
+| Administración de Sistemas Informáticos en Red | Prometeo by ThePower | Windows Server, Linux, redes, bases de datos, virtualización y copias |
 
-**[ Ciberseguridad, Infraestructura e Inteligencia Artificial ]**
-<p align="left">
-  <img src="https://img.shields.io/badge/Proxmox-Virtualización-E57000?style=flat-square&logo=proxmox&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMware-Hipervisor-607078?style=flat-square&logo=vmware&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hetzner-Servidores_Cloud-D50C2D?style=flat-square&logo=hetzner&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-Infraestructura_IaC-844FBA?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailscale-Redes_SDN-111111?style=flat-square&logo=tailscale&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Wazuh-SIEM_&_Defensa-005E8C?style=flat-square&logo=wazuh&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nessus-Escáner_Vulnerabilidades-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/Burp_Suite-Seguridad_Web-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-Análisis_DAST-005599?style=flat-square&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-Explotación-333333?style=flat-square&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-Análisis_de_Tráfico-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/SonarQube-Análisis_SAST-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trivy-Análisis_SCA-008080?style=flat-square" />
-  <img src="https://img.shields.io/badge/Semgrep-Auditoría_de_Código-FF4500?style=flat-square" />
-  <img src="https://img.shields.io/badge/Gitleaks-Detección_de_Secretos-333333?style=flat-square" />
-  <br>
-  <img src="https://img.shields.io/badge/Claude_Code-Agente_IA-D97757?style=flat-square" />
-  <img src="https://img.shields.io/badge/Ollama-LLM_Local-FFFFFF?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/LM_Studio-Modelos_IA-4B0082?style=flat-square" />
-  <img src="https://img.shields.io/badge/Antigravity-Automatización-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/Obsidian-Base_de_Conocimiento-483699?style=flat-square&logo=obsidian&logoColor=white" />
-</p>
+### Certificaciones y cursos
 
----
+| Tema | Certificaciones y cursos |
+| --- | --- |
+| Pentesting | eJPTv2 de INE Security, pentesting con agentes de IA de NetSentinel y taller de hacking ético del INCIBE |
+| Defensa | Protección contra amenazas y mitigación de incidentes con Microsoft Defender |
+| Nube y contenedores | AWS Academy Cloud Foundations, Docker, Kubernetes y DevOps |
+| Redes | Cuatro cursos de Cisco Networking Academy, de fundamentos a configuración de equipos |
 
-<br>
+## Charlas y colaboraciones
 
-### >_ Proyectos Destacados y Laboratorios
-
-Además de las webs en producción, gran parte de mi trabajo reside en arquitecturas orientadas a la ciberseguridad, plataformas B2B y desarrollos de clientes. Varios de estos proyectos se mantienen privados por seguridad operativa o acuerdos comerciales.
-
-| Repositorio / Entorno | Estado | Descripción de la Arquitectura |
-| :--- | :--- | :--- |
-| **Shotafry / Argos** | Privado | Plataforma SecOps en desarrollo (TypeScript, Next.js), unifica inventario IT y escaneos de vulnerabilidades. |
-| **CybESphere / backend** | Privado | Core de la plataforma de eventos de ciberseguridad. Desarrollado en Go integrando pipelines de DevSecOps con SonarQube y Trivy. |
-| **CybESphere / frontend** | Privado | Interfaz de usuario de la plataforma comunitaria, desarrollada en React bajo principios de Security by Design. |
-| **Shotafry / 1mpulso** | Privado | Código fuente de mi agencia WaaS. Arquitectura basada en islas de Astro y TailwindCSS para carga estática y gran rendimiento. |
-| **Shotafry / Izhar-Multiservicios** | Privado | Desarrollo web integral para cliente final. Enfocado en alta conversión, despliegue ultra rápido y SEO técnico. |
-| **Shotafry / cantabria-security** | Privado | Proyecto personal B2B orientado a la auditoría, consultoría y venta de servicios de ciberseguridad a nivel local. |
-| **Infraestructura Homelab** | Activo | Laboratorio físico donde pruebo despliegues y servicios. Gestionado al 100% con Proxmox, almacenamiento redundante con TrueNAS y redes privadas. |
-
----
-
-### >_ Baúl de Proyectos
-
-Aquí puedes ver el resto de mi trayectoria, desde mis primeros pasos en desarrollo hasta prácticas de configuración, bases de datos y ejercicios académicos.
-
-<details>
-<summary><b>[+] Ciberseguridad y Sistemas (Máster / ASIR)</b></summary>
-
-- **[Master-de-Ciberseguridad](https://github.com/Shotafry/Master-de-Ciberseguridad):** Recopilación de todos mis trabajos y laboratorios del máster.
-- **[LEMP-Stack](https://github.com/Shotafry/LEMP-Stack):** Pila LEMP moderna para prácticas rápidas de despliegue de sistemas.
-- **[SQL-1-Ejercicios](https://github.com/Shotafry/SQL-1-Ejercicios):** Gestión, administración y consultas avanzadas de bases de datos relacionales.
-</details>
-
-<details>
-<summary><b>[+] Desarrollo Web y PHP (IAW)</b></summary>
-
-- **[Ejercicios-PHP-IAW](https://github.com/Shotafry/Ejercicios-PHP-IAW):** Prácticas de programación en servidor para el grado de ASIR.
-- **[Blog-de-Wordpress---IAW](https://github.com/Shotafry/Blog-de-Wordpress---IAW):** Implementación, despliegue y personalización de CMS.
-- **[Frontend-CibESphere](https://github.com/Shotafry/Frontend-CibESphere):** Prototipo inicial y cara visible del proyecto principal, desplegado en Vercel.
-- **[ciblo4](https://github.com/Shotafry/ciblo4):** Proyecto inicial de CybEsphere estructurado con TypeScript.
-</details>
-
-<details>
-<summary><b>[+] Fundamentos (JS, HTML, CSS)</b></summary>
-
-- **JavaScript:** [Ejercicios Básicos](https://github.com/Shotafry/Javascript-1-Ejercicios-basicos), [Bucles y Funciones](https://github.com/Shotafry/Javascript-2-Bucles-y-funciones), [Ejercicios Avanzados](https://github.com/Shotafry/Javascript-3-Ejercicios-avanzados), [Ejercicios DOM](https://github.com/Shotafry/DOM-1-Ejercicios-DOM) y [Tienda Digital DOM](https://github.com/Shotafry/DOM-2-Tienda-Digital-con-DOM).
-- **Diseño Web (CSS):** [Posicionamiento](https://github.com/Shotafry/CSS-1.0-Posicionamiento), [Flexbox](https://github.com/Shotafry/CSS-1.1-Posicionamiento-con-Flex), [Grid](https://github.com/Shotafry/CSS-1.2-Posicionamiento-con-Grid) y [Proyecto Final de Tienda Virtual](https://github.com/Shotafry/CSS-2.0-Tienda-Digital).
-- **HTML:** [Arquitectura del HTML5](https://github.com/Shotafry/HTML-1.0-Arquitectura-del-HTML).
-</details>
-
----
-
-### >_ Contacto y Colaboraciones
-
-Si te interesa mi perfil técnico, quieres auditar algún proyecto o necesitas agendar una charla de concienciación de ciberseguridad para tu colegio o asociación, hablemos.
-
-<p align="left">
-<a href="https://linkedin.com/in/braylozano" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:braylozano.sec@gmail.com" target="blank"><img src="https://img.shields.io/badge/Correo_Electrónico-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-</p>
+Como cibercooperante del INCIBE doy talleres de concienciación en colegios de Cantabria. Si quieres uno para tu centro o asociación, o tienes entre manos un proyecto de seguridad donde pueda ayudar, escríbeme a [contacto@braylozano.com](mailto:contacto@braylozano.com).
