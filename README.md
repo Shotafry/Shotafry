@@ -4,11 +4,17 @@ Soy especialista en ciberseguridad en Fonestar Sistemas, con días bastante dist
 
 Empecé de joven, allá por 2011, arreglando ordenadores. De los años de soporte me quedan la costumbre de buscar la causa antes de tocar nada y la de explicar las cosas para que las entienda cualquiera.
 
+<details>
+<summary><b>Ver más</b></summary>
+<br>
+
 La IA me pilló estudiando, así que aprendí a trabajar en seguridad con ella al lado. Recuerdo pasarme horas con una consulta de KQL para encontrar una sola cosa entre miles de registros. Con agentes que cruzan varias fuentes a la vez es cuestión de minutos, un tiempo que ahora dedico a entender lo que ha salido.
 
 Con las herramientas me ha pasado igual: Talos y Nexo están hechos con agentes, con mis pruebas y controles de seguridad de por medio, cuando antes me habría quedado en un par de scripts. Hoy aporto en áreas que hace unos años habría tenido que dejar en manos de otro.
 
 Uno de mis pasatiempos es desmontar vulnerabilidades famosas. Metabase publicó la suya casi sin detalles, así que reconstruí el ataque con técnicas de diff sobre el parche y muchas inyecciones de prueba, hasta tener una prueba de concepto funcional en varias versiones. Los agentes me quitan las horas más pesadas de ese trabajo, las que antes me dejaban fuera de este tipo de fallos.
+
+</details>
 
 [braylozano.com](https://braylozano.com) - [LinkedIn](https://www.linkedin.com/in/braylozano) - [contacto@braylozano.com](mailto:contacto@braylozano.com)
 
