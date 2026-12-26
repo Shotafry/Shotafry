@@ -64,7 +64,7 @@ Plantillas para GitHub Actions que analizan cada pull request y bloquean solo lo
     <td width="50%" valign="top"><a href="https://multiserviciosizhar.com"><img src="imagenes/izhar.webp" alt="Multiservicios Izhar"></a><br><b><a href="https://multiserviciosizhar.com">Multiservicios Izhar</a></b><br>Web de una empresa de reformas de Madrid, hecha con 1mpulso.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/CybESphere"><img src="imagenes/cybesphere.webp" alt="CybESphere"></a><br><b><a href="https://github.com/CybESphere">CybESphere</a></b><br>Plataforma para reunir los eventos de ciberseguridad de España, desarrollada en equipo. Está en pausa.</td>
+    <td width="50%" valign="top"><a href="https://github.com/CybESphere"><img src="imagenes/cybesphere.webp" alt="CybESphere"></a><br><b><a href="https://github.com/CybESphere">CybESphere</a></b><br>Plataforma para reunir los eventos de ciberseguridad de España, ahora en pausa. Es un proyecto en equipo en el que me encargué del desarrollo y de la seguridad.</td>
     <td width="50%" valign="top"><a href="https://github.com/Shotafry/fundamentos-web"><img src="imagenes/fundamentos-web.svg" alt="Fundamentos web"></a><br><b><a href="https://github.com/Shotafry/fundamentos-web">Fundamentos web</a></b><br>Las webs con las que aprendí HTML, CSS y JavaScript en 2024, con sus correcciones actuales.</td>
   </tr>
 </table>
